@@ -29,7 +29,7 @@
 
   // Reveal on scroll (skipped when the visitor prefers reduced motion).
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var targets = document.querySelectorAll('.project, .about-grid, .tool-grid, .contact h2, .contact .lead, .contact .cta, .more');
+  var targets = document.querySelectorAll('.project, .about-grid, .tool-grid, .channel h2, .channel .lead, .channel .cta, .contact h2, .contact .lead, .contact .cta, .more');
   if (reduce || !('IntersectionObserver' in window)) return;
 
   targets.forEach(function (el) { el.classList.add('rv'); });
