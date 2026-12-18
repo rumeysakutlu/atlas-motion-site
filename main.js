@@ -5,6 +5,24 @@
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
+  // In-page links scroll without leaving "#top", "#work" ... in the address bar.
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[href^="#"]');
+    if (!a || ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    var id = a.getAttribute('href').slice(1);
+    var target = id && id !== 'top' ? document.getElementById(id) : null;
+    if (id && id !== 'top' && !target) return;
+    ev.preventDefault();
+    if (target) {
+      target.scrollIntoView();
+      if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+      target.focus({ preventScroll: true });
+    } else {
+      window.scrollTo(0, 0);
+    }
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  });
+
   // Footer year.
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
