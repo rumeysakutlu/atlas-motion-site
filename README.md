@@ -1,6 +1,6 @@
-# Atlas Motion
+# Rümeysa Kutlu
 
-Portfolio site for Atlas Motion — video editor & AI motion artist (Istanbul).
+Portfolio site for Rümeysa Kutlu — video editor & AI motion artist (Istanbul).
 
 Static site: `index.html`, `style.css`, `main.js`, images and the video at the top level. No build step.
 
