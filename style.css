@@ -107,6 +107,18 @@ section { padding: clamp(72px, 12vw, 160px) var(--pad); }
   box-shadow: 0 40px 90px -30px rgba(59, 107, 255, 0.35), 0 0 0 1px var(--line);
   margin-inline: auto;
 }
+/* wide (landscape) project: video on top, details below */
+.project + .project { margin-top: clamp(72px, 11vw, 150px); padding-top: clamp(40px, 6vw, 72px); border-top: 1px solid var(--line); }
+.project.wide { grid-template-columns: 1fr; gap: clamp(28px, 4vw, 56px); }
+.project.wide .player { position: static; }
+.project.wide .player video { width: 100%; height: auto; max-height: none; aspect-ratio: 16 / 9; }
+.project.wide .info { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(32px, 6vw, 96px); align-items: start; }
+.project.wide .info > .tag, .project.wide .info > .title, .project.wide .info > .sub, .project.wide .info > .body { grid-column: 1; }
+.project.wide .info > .meta { grid-column: 2; grid-row: 1 / span 4; margin-top: 0; align-self: end; }
+.project.wide .info > .stills { grid-column: 1 / -1; }
+.project.wide .title { font-size: clamp(48px, 7.5vw, 112px); }
+.project.wide .sub { max-width: 30ch; }
+.project.wide .stills img { aspect-ratio: 16 / 9; }
 .info .tag { margin-bottom: 18px; }
 .title { font-weight: 600; font-size: clamp(54px, 9vw, 140px); line-height: 0.92; letter-spacing: -0.05em; }
 .sub { margin-top: 22px; font-size: clamp(20px, 2.2vw, 28px); line-height: 1.3; color: #dfe5f2; letter-spacing: -0.01em; max-width: 24ch; }
@@ -159,6 +171,10 @@ section { padding: clamp(72px, 12vw, 160px) var(--pad); }
   .project { grid-template-columns: 1fr; }
   .player { position: static; }
   .player video { height: auto; width: min(100%, 420px); max-height: 78vh; }
+  .project.wide .player video { width: 100%; max-height: none; }
+  .project.wide .info { display: block; }
+  .project.wide .info > .meta { margin-top: 40px; }
+  .project.wide .stills { grid-template-columns: 1fr; }
   .about-grid { grid-template-columns: 1fr; }
   .portrait img { max-width: 220px; }
   .tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
