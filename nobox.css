@@ -45,4 +45,4 @@ body[data-view="home"]::before { inset: -8%; background: radial-gradient(75% 46%
 :root { --ink: #fff; --mute: #fff; --orange: #fff; }
 .me p, .me .sub, .menu a, .menu a:hover, .menu a:active, .menu a:focus-visible, .nav a, .brand, .label, .tag, .eyebrow, .lead, .about-text p, .tool-col h3, .tool-col li, .credits dt, .credits dd, .card-title, .sheet-title, .foot, .brand-sm { color: #fff; }
 /* phones: the text starts a little higher, so less empty colour sits above the name */
-@media (max-width: 899px) { .reel { height: 30vh; height: 30svh; min-height: 180px; } .menu { margin-top: 0; padding-top: clamp(40px, 7svh, 64px); } }
+@media (max-width: 899px) { .reel { height: 23vh; height: 23svh; min-height: 140px; } .menu { margin-top: 0; padding-top: clamp(40px, 7svh, 64px); } }
