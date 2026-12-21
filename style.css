@@ -123,9 +123,9 @@ html.locked { overflow: hidden; }
 .sheet.tall .stills img, .sheet.tall .stills video { aspect-ratio: 9 / 16; max-height: none; object-fit: cover; }
 .sheet-body { padding: clamp(22px, 4vw, 44px); }
 .sheet-title { font-weight: 600; font-size: clamp(30px, 4vw, 48px); line-height: 1.05; letter-spacing: -0.035em; }
-.credits { display: flex; flex-wrap: wrap; gap: 18px 44px; margin-top: 30px; }
-.credits dt { font-size: 14px; color: var(--mute); }
-.credits dd { font-size: 16px; font-weight: 500; }
+.credits { display: flex; flex-wrap: wrap; gap: 24px 56px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); font-family: "Outfit", var(--sans); }
+.credits dt { font-size: 15px; font-weight: 300; letter-spacing: 0.04em; color: var(--mute); margin-bottom: 2px; }
+.credits dd { font-size: clamp(24px, 3vw, 30px); font-weight: 500; line-height: 1.2; letter-spacing: -0.01em; }
 .stills { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 32px; }
 .stills img, .sheet .stills video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; }
 
