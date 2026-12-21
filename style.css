@@ -118,6 +118,9 @@ html.locked { overflow: hidden; }
 .close { position: sticky; top: 14px; z-index: 2; float: right; margin: 14px 14px -58px 0; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(7, 10, 18, 0.72); color: var(--ink); font-size: 17px; cursor: pointer; }
 .close:hover { background: var(--ink); color: var(--bg); }
 .sheet video { width: 100%; aspect-ratio: 16 / 9; background: #000; }
+.sheet.tall { width: min(520px, calc(100% - 32px)); }
+.sheet.tall video { aspect-ratio: 9 / 16; max-height: calc(100vh - 140px); max-height: calc(100dvh - 140px); object-fit: contain; }
+.sheet.tall .stills img, .sheet.tall .stills video { aspect-ratio: 9 / 16; max-height: none; object-fit: cover; }
 .sheet-body { padding: clamp(22px, 4vw, 44px); }
 .sheet-title { font-weight: 600; font-size: clamp(30px, 4vw, 48px); line-height: 1.05; letter-spacing: -0.035em; }
 .credits { display: flex; flex-wrap: wrap; gap: 18px 44px; margin-top: 30px; }

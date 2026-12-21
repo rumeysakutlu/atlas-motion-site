@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 
@@ -52,6 +52,11 @@
       <button class="card" type="button" data-open="d-skyland" aria-haspopup="dialog">
         <span class="thumb"><img src="hom-1.jpg" alt="" loading="lazy"></span>
         <span class="card-title">Skyland HOM</span>
+      </button>
+
+      <button class="card" type="button" data-open="d-yk" aria-haspopup="dialog">
+        <span class="thumb"><img src="yk-cover.jpg" alt="" loading="lazy"></span>
+        <span class="card-title">Yapı Kredi Step</span>
       </button>
 
       <button class="card" type="button" data-open="d-music" aria-haspopup="dialog">
@@ -155,6 +160,28 @@
         <li><img src="hom-2.jpg" alt="Copper and glass pendant lamps hanging from a rail decorated with garlands and red bows" loading="lazy"></li>
         <li><video class="loop" muted loop playsinline preload="none" poster="hom-3.jpg" src="hom-loop-2.mp4" aria-label="Two robotic arms about to lift a green armchair wrapped in a red bow from a conveyor belt"></video></li>
         <li><img src="hom-4.jpg" alt="Sleighs carrying a sofa, an armchair and a glass table, each tied with a red ribbon" loading="lazy"></li>
+      </ul>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="sheet tall" id="d-yk" aria-labelledby="d-yk-title">
+  <div class="sheet-inner">
+    <button class="close" type="button" aria-label="Close" autofocus>✕</button>
+    <video controls playsinline preload="none" poster="yk-1.jpg" aria-label="Yapı Kredi Step, a vertical campaign film">
+      <source src="yk-web.mp4" type="video/mp4">
+      Your browser can't play this video.
+    </video>
+    <div class="sheet-body">
+      <h3 class="sheet-title" id="d-yk-title">Yapı Kredi Step</h3>
+      <dl class="credits">
+        <div><dt>Art</dt><dd>Nisa Alkan</dd></div>
+        <div><dt>AI motion</dt><dd>Rümeysa Kutlu</dd></div>
+      </dl>
+      <ul class="stills" aria-label="Frames from the film">
+        <li><img src="yk-2.jpg" alt="A woman paying at a small shop while her phone shows Step points earned" loading="lazy"></li>
+        <li><img src="yk-3.jpg" alt="A phone screen showing 30 Step points and a mint green Fiat Topolino" loading="lazy"></li>
+        <li><video class="loop" muted loop playsinline preload="none" poster="yk-4.jpg" src="yk-loop.mp4" aria-label="A mint green Fiat Topolino in a blue studio set with a raffle ticket"></video></li>
       </ul>
     </div>
   </div>
