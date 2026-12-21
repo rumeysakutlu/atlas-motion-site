@@ -15,8 +15,14 @@
     ev.preventDefault(); ev.stopImmediatePropagation();
     var v = a.getAttribute('href').slice(1);
     if (names.indexOf(v) < 0) v = 'home';
-    if (v !== document.body.dataset.view) history.pushState({ view: v }, '');
-    show(v);
+    function go() {
+      if (v !== document.body.dataset.view) history.pushState({ view: v }, '');
+      show(v);
+    }
+    // home menu: let the word grow for a moment before the section opens
+    if (!a.closest('.menu') || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return go();
+    a.classList.add('press');
+    setTimeout(function () { a.classList.remove('press'); go(); }, 220);
   }, true);
   window.addEventListener('popstate', function (ev) {
     if (ev.state && ev.state.sheet) return;
