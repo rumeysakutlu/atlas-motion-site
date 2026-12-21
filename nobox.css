@@ -1,0 +1,43 @@
+/* the site's own blue + orange, cleaned up: bento home, one modern typeface */
+:root { --bg: #06080f; --bg-2: #0c1020; --ink: #f5f7fc; --mute: #9aa3ba; --line: rgba(255,255,255,.1); --orange: #ff6a2b; --blue: #3b6bff; --sans: "Outfit", -apple-system, "Helvetica Neue", Arial, sans-serif; --display: var(--sans); }
+body { background: transparent; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: radial-gradient(70% 45% at 0% 0%, rgba(255,106,43,.34), transparent 70%), radial-gradient(80% 50% at 100% 12%, rgba(59,107,255,.42), transparent 70%), var(--bg); }
+.work, .channel, .about, .contact { background: transparent; }
+.glow, .grain { display: none; }
+h1, h2, h3, .brand, .brand-sm, .card-title, .sheet-title, .credits, .credits dd { font-family: var(--sans); }
+
+/* home: no boxes. the work plays edge to edge and melts into the page */
+.hero, body[data-view="home"] .hero { justify-content: flex-start; min-height: 100vh; min-height: 100svh; padding: 0 28px 28px; }
+.reel { position: relative; margin: 0 -28px; height: 40vh; height: 40svh; min-height: 230px; -webkit-mask-image: linear-gradient(#000 45%, transparent); mask-image: linear-gradient(#000 45%, transparent); }
+.me { position: relative; margin-top: -34px; }
+.me h1 { font-weight: 300; font-size: clamp(58px, 17vw, 76px); line-height: .96; letter-spacing: -.035em; }
+.me p { margin: 14px 0 0; font-size: 12px; font-weight: 400; letter-spacing: .16em; text-transform: uppercase; line-height: 1.7; color: #ff9a6b; }
+.menu { display: grid; justify-items: start; margin-top: auto; padding-top: 24px; }
+.menu a { font-size: clamp(28px, 8vw, 34px); font-weight: 300; line-height: 1; padding: 9px 0; letter-spacing: -.01em; text-decoration: none; color: #dfe4f4; transition: color .2s, transform .2s; }
+.menu a:hover, .menu a:active, .menu a:focus-visible { color: #ff8a4d; transform: translateX(8px); }
+@media (min-width: 900px) {
+  body[data-view="home"] .hero { justify-content: center; padding: 56px 6vw; position: relative; overflow: hidden; }
+  .reel { position: absolute; inset: 0 0 0 38%; margin: 0; height: auto; z-index: -1; -webkit-mask-image: linear-gradient(90deg, transparent, #000 55%); mask-image: linear-gradient(90deg, transparent, #000 55%); }
+  .me { margin-top: 0; }
+  .me h1 { font-size: clamp(90px, 9vw, 160px); }
+  .menu { display: flex; flex-wrap: wrap; gap: 0 40px; margin-top: 56px; padding: 0; }
+  .menu a { font-size: 26px; }
+  .menu a:hover { transform: translateY(-3px); }
+}
+
+/* inner pages */
+body:not([data-view="home"]) .bar, .bar.solid { background: rgba(6,8,15,.82); border-color: var(--line); }
+.bar { padding-right: calc(var(--pad) + 62px); }
+.nav a { font-weight: 500; }
+.nav a[aria-current="page"] { color: var(--ink); box-shadow: none; text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 8px; }
+.back { position: absolute; right: var(--pad); top: 11px; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); background: rgba(255,255,255,.08); color: var(--ink); text-decoration: none; }
+.back:hover { background: var(--ink); color: var(--bg); }
+@media (max-width: 860px) { .bar { padding-right: var(--pad); } .brand { min-height: 36px; display: flex; align-items: center; } }
+/* let the blue and orange show around the name and menu */
+body[data-view="home"]::before { background: radial-gradient(90% 45% at 105% 52%, rgba(59,107,255,.42), transparent 70%), radial-gradient(85% 42% at -5% 98%, rgba(255,106,43,.34), transparent 70%), var(--bg); }
+
+/* top stays empty: only the colours, drifting slowly */
+body[data-view="home"]::before { inset: -8%; background: radial-gradient(75% 46% at 8% 8%, rgba(255,106,43,.55), transparent 70%), radial-gradient(85% 52% at 96% 22%, rgba(59,107,255,.62), transparent 70%), var(--bg); animation: breathe 14s ease-in-out infinite alternate; }
+@keyframes breathe { to { transform: translate(3%, 2%) scale(1.07); } }
+.reel { -webkit-mask-image: none; mask-image: none; }
+@media (prefers-reduced-motion: reduce) { body[data-view="home"]::before { animation: none; } }
