@@ -1,5 +1,5 @@
 (function () {
-  var names = ['work', 'uygur-atlasi', 'about', 'tools', 'contact'];
+  var names = ['work', 'uygur-atlasi', 'about', 'contact'];
   function show(v) {
     if (names.indexOf(v) < 0) v = 'home';
     document.body.dataset.view = v;
