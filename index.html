@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="style.css?v=10">
 <link rel="stylesheet" href="views.css?v=3">
 <link rel="stylesheet" href="nobox.css?v=4">
+<link rel="stylesheet" href="form.css?v=1">
 </head>
 <body data-view="home">
 
@@ -133,8 +134,18 @@
     </div>
     <p class="label tag">Contact</p>
     <h2 id="contact-title">Let's make something that moves.</h2>
-    <p class="lead">Have a short film, a social campaign or an AI motion idea? Take a look at the work and get in touch through Behance.</p>
-    <a class="cta" href="https://www.behance.net/atlasmotion">My work on Behance <span aria-hidden="true">↗</span></a>
+    <p class="lead">Have a short film, a social campaign or an AI motion idea? Write to me here.</p>
+    <form class="form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="33e2d627-60fd-46c5-b001-90ba9e41c9e4">
+      <input type="hidden" name="subject" value="New message from rumeysakutlu.com">
+      <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
+      <label>Name <input type="text" name="name" autocomplete="given-name" required></label>
+      <label>Surname <input type="text" name="surname" autocomplete="family-name" required></label>
+      <label class="wide">Email <input type="email" name="email" autocomplete="email" required></label>
+      <label class="wide">Notes <textarea name="message" rows="4" required></textarea></label>
+      <button type="submit">Send</button>
+      <p class="status" role="status"></p>
+    </form>
   </section>
 
 </main>
@@ -226,5 +237,6 @@
 
 <script src="main.js?v=7"></script>
 <script src="views.js?v=3"></script>
+<script src="form.js?v=1"></script>
 </body>
 </html>
