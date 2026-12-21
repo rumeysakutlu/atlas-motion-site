@@ -1,0 +1,22 @@
+main > section, .foot { display: none; }
+body[data-view="home"] .hero { display: flex; }
+body[data-view="work"] #work, body[data-view="uygur-atlasi"] #uygur-atlasi, body[data-view="about"] #about, body[data-view="tools"] #tools, body[data-view="contact"] #contact { display: block; min-height: 100vh; min-height: 100dvh; padding-top: 140px; animation: in .35s ease both; }
+body:not([data-view="home"]) .foot { display: flex; }
+body[data-view="home"] .bar { display: none; }
+body:not([data-view="home"]) .bar { background: rgba(7,10,18,.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+.nav a { display: inline-block !important; }
+.nav a[aria-current="page"] { color: var(--ink); box-shadow: 0 2px 0 var(--ink); }
+.hero { justify-content: space-between; min-height: 100vh; min-height: 100dvh; padding-top: clamp(64px, 12vh, 140px); }
+.hero-foot { display: none; }
+.home-top { margin-top: 6vh; }
+.tabs { display: grid; gap: 0; width: 100%; border-top: 1px solid rgba(238,241,248,.16); }
+.tabs a { display: flex; justify-content: space-between; align-items: center; min-height: 62px; border-bottom: 1px solid rgba(238,241,248,.16); text-decoration: none; font-family: var(--display); font-weight: 600; font-size: 24px; letter-spacing: -0.02em; transition: padding .25s, background .25s; }
+.tabs a span { font-weight: 400; color: var(--mute); transition: transform .25s; }
+.tabs a:hover { padding: 0 12px; background: rgba(238,241,248,.06); }
+.tabs a:hover span { transform: translateX(4px); color: var(--ink); }
+@media (min-width: 900px) { .tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: 24px; border-top: 0; } .tabs a { border-bottom: 0; border-top: 1px solid rgba(238,241,248,.3); min-height: 84px; } }
+@media (max-width: 860px) { .bar { flex-direction: column; align-items: flex-start; gap: 4px; } .nav { width: 100%; overflow-x: auto; gap: 18px; scrollbar-width: none; } }
+@media (prefers-reduced-motion: reduce) { main > section { animation: none !important; } }
+@keyframes in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+body:not([data-view="home"]) .hero { display: none; }
+@media (max-width: 480px) { .nav { gap: 13px; } .nav a { font-size: 14px; } }
