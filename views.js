@@ -7,6 +7,7 @@
       if (a.getAttribute('href') === '#' + v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
     window.scrollTo({ top: 0, behavior: 'instant' });
+    if (v === 'home') document.querySelectorAll('.bento video').forEach(function (c) { c.muted = true; var p = c.play(); if (p) p.catch(function () {}); });
   }
   // runs before the old smooth-scroll handler; the address bar stays clean
   window.addEventListener('click', function (ev) {

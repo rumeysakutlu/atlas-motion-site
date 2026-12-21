@@ -6,13 +6,13 @@
 <title>Rümeysa Kutlu — Video editor &amp; AI motion artist</title>
 <meta name="claude:search" content="Portfolio website of Rümeysa Kutlu, a video editor and AI motion artist based in Istanbul. A dark, blue-black single page with a large wordmark, a work section with project cards that open into video detail views, an about section, a tools list and contact links. Looks like a modern studio or showreel site.">
 <meta name="description" content="Rümeysa Kutlu is a video editor and AI motion artist based in Istanbul, where editing craft meets generative AI.">
-<meta name="theme-color" content="#070A12">
+<meta name="theme-color" content="#06080F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=10">
 <link rel="stylesheet" href="views.css?v=3">
-<link rel="stylesheet" href="type.css?v=1">
+<link rel="stylesheet" href="modern.css?v=1">
 </head>
 <body data-view="home">
 
@@ -27,33 +27,23 @@
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </nav>
+  <a class="back" href="#top" aria-label="Back to home"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
 </header>
 
 <main id="top">
 
   <section class="hero" aria-labelledby="hero-title">
-    <div class="glow" aria-hidden="true">
-      <span class="blob b1"></span>
-      <span class="blob b2"></span>
-      <span class="blob b3"></span>
+    <div class="me">
+      <p>Video editor &amp; AI motion artist · Istanbul</p>
+      <h1 id="hero-title">Rümeysa<br>Kutlu</h1>
     </div>
-    <div class="grain" aria-hidden="true"></div>
-
-    <div class="home-top">
-    <p class="eyebrow label">Video editor &amp; AI motion artist · Istanbul</p>
-    <h1 id="hero-title" class="wordmark">Rümeysa <br><span class="serif">Kutlu</span></h1>
-    </div>
-    <nav class="tabs" aria-label="Sections">
-      <a href="#work">Work <span aria-hidden="true">→</span></a>
-      <a href="#uygur-atlasi">Uygur Atlası <span aria-hidden="true">→</span></a>
-      <a href="#tools">Tools <span aria-hidden="true">→</span></a>
-      <a href="#about">About <span aria-hidden="true">→</span></a>
-      <a href="#contact">Contact <span aria-hidden="true">→</span></a>
+    <nav class="bento" aria-label="Sections">
+      <a class="tile t-work" href="#work"><video src="hom-loop-1.mp4" muted loop autoplay playsinline preload="auto" aria-hidden="true" poster="hom-1.jpg"></video><video src="uygur-loop-1.mp4" poster="uygur-1.jpg" muted loop autoplay playsinline preload="auto" aria-hidden="true"></video><video src="yk-loop-1.mp4" poster="yk-cover.jpg" muted loop autoplay playsinline preload="auto" aria-hidden="true"></video><b>Work</b></a>
+      <a class="tile t-atlas" href="#uygur-atlasi"><b>Uygur<br>Atlası</b><small>@uygur_atlasi</small></a>
+      <a class="tile t-about" href="#about"><img src="portrait.jpg" alt=""><b>About</b></a>
+      <a class="tile t-tools" href="#tools"><div class="marquee" aria-hidden="true"><span>Final Cut Pro · Premiere Pro · CapCut · Nano Banana · ChatGPT · Final Cut Pro · Premiere Pro · CapCut · Nano Banana · ChatGPT · Final Cut Pro · Premiere Pro · CapCut · Nano Banana · ChatGPT · Final Cut Pro · Premiere Pro · CapCut · Nano Banana · ChatGPT · </span><span>Kling · Seedance · Wan · Magi · ElevenLabs · Suno · Kling · Seedance · Wan · Magi · ElevenLabs · Suno · Kling · Seedance · Wan · Magi · ElevenLabs · Suno · Kling · Seedance · Wan · Magi · ElevenLabs · Suno · </span></div><b>Tools</b></a>
+      <a class="tile t-contact" href="#contact"><b>Contact</b></a>
     </nav>
-    <div class="hero-foot">
-      <p class="lead">Where editing craft meets generative AI. Short-form stories, cut tight and moved by AI.</p>
-      <a class="cta" href="#work">See the work <span aria-hidden="true">↓</span></a>
-    </div>
   </section>
 
   <section class="work" id="work" aria-labelledby="work-title">
@@ -240,6 +230,6 @@
 </dialog>
 
 <script src="main.js?v=7"></script>
-<script src="views.js"></script>
+<script src="views.js?v=2"></script>
 </body>
 </html>
