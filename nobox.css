@@ -41,3 +41,6 @@ body[data-view="home"]::before { inset: -8%; background: radial-gradient(75% 46%
 @keyframes breathe { to { transform: translate(3%, 2%) scale(1.07); } }
 .reel { -webkit-mask-image: none; mask-image: none; }
 @media (prefers-reduced-motion: reduce) { body[data-view="home"]::before { animation: none; } }
+/* every piece of text is plain white */
+:root { --ink: #fff; --mute: #fff; --orange: #fff; }
+.me p, .me .sub, .menu a, .menu a:hover, .menu a:active, .menu a:focus-visible, .nav a, .brand, .label, .tag, .eyebrow, .lead, .about-text p, .tool-col h3, .tool-col li, .credits dt, .credits dd, .card-title, .sheet-title, .foot, .brand-sm { color: #fff; }
