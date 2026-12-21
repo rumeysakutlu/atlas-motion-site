@@ -124,7 +124,7 @@ html.locked { overflow: hidden; }
 .credits dt { font-size: 14px; color: var(--mute); }
 .credits dd { font-size: 16px; font-weight: 500; }
 .stills { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 32px; }
-.stills img { width: 100%; height: auto; border-radius: 14px; }
+.stills img, .sheet .stills video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; }
 
 /* about */
 .channel { background: var(--bg); border-top: 1px solid var(--line); }
@@ -166,7 +166,7 @@ html.locked { overflow: hidden; }
   .nav a:nth-child(3), .nav a:nth-child(4) { display: none; }
   .cards { grid-template-columns: 1fr; }
   .stills { gap: 10px; }
-  .stills img { border-radius: 10px; }
+  .stills img, .sheet .stills video { border-radius: 10px; }
   .about-grid { grid-template-columns: 1fr; }
   .portrait img { max-width: 220px; }
   .tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

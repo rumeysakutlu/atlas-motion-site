@@ -31,6 +31,17 @@
       if (sheet.open || !sheet.showModal) return;
       sheet.showModal();
       sheet.scrollTop = 0;
+      // The short clips under the film play like GIFs while they are on screen.
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+        sheet.loops = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            var v = e.target;
+            if (e.isIntersecting && sheet.open) { v.muted = true; var p = v.play(); if (p) p.catch(function () {}); }
+            else v.pause();
+          });
+        }, { root: sheet, rootMargin: '120px 0px' });
+        sheet.querySelectorAll('.loop').forEach(function (v) { sheet.loops.observe(v); });
+      }
       document.documentElement.classList.add('locked');
       history.pushState({ sheet: sheet.id }, '');
     });
@@ -40,7 +51,8 @@
     // A click on the dimmed area around the panel closes it.
     sheet.addEventListener('click', function (ev) { if (ev.target === sheet) sheet.close(); });
     sheet.addEventListener('close', function () {
-      sheet.querySelector('video').pause();
+      if (sheet.loops) sheet.loops.disconnect();
+      sheet.querySelectorAll('video').forEach(function (v) { v.pause(); });
       document.documentElement.classList.remove('locked');
       if (history.state && history.state.sheet) history.back();
     });
